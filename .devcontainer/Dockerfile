@@ -1,7 +1,7 @@
 FROM node:24.11.1-bookworm
-ENV PS_VERSION=0.21.64 \
-    URSIM_VERSION=0.19.135 \
-    SDK_VERSION=6.6.66
+ENV PS_VERSION=0.22.210 \
+    URSIM_VERSION=0.20.429 \
+    SDK_VERSION=6.7.115
 SHELL ["/bin/bash", "-c"]
 
 RUN set -ex; \
@@ -18,7 +18,8 @@ RUN set -ex; \
              python3-pip \
              binutils \
              git \
-             rsync; \
+             rsync \
+             sshpass; \
     rm -rf /var/lib/apt/lists/*
 
 #   Install docker

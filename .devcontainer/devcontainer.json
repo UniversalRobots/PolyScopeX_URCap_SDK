@@ -25,11 +25,11 @@
   },
   "onCreateCommand": "sudo chmod 666 /var/run/docker.sock",
   "updateContentCommand": {
-    "setOwnership": "sudo chown -R dev:dev ${containerWorkspaceFolder} /ursim-polyscopex-0.19.135 /sdk-polyscopex-6.6.66"
+    "setOwnership": "sudo chown -R dev:dev ${containerWorkspaceFolder} /ursim-polyscopex-0.20.429 /sdk-polyscopex-6.7.115"
   },
   "postCreateCommand": {
-    "prepareUrsim": "sudo rm -f run-simulator && ln -s /ursim-polyscopex-0.19.135/run-simulator ${containerWorkspaceFolder}",
-    "prepareSdk": "sudo rsync -ac --info=progress2 --exclude=install.sh --exclude=readme.txt /sdk-polyscopex-6.6.66/ ${containerWorkspaceFolder}"
+    "prepareUrsim": "sudo rm -f run-simulator && ln -s /ursim-polyscopex-0.20.429/run-simulator ${containerWorkspaceFolder}",
+    "prepareSdk": "sudo rsync -ac --info=progress2 --exclude=install.sh --exclude=readme.txt /sdk-polyscopex-6.7.115/ ${containerWorkspaceFolder}"
   },
   "postStartCommand": "sudo chmod 666 /var/run/docker.sock",
   "containerEnv": {
@@ -48,7 +48,7 @@
         "angular.languageServer.useBundled": true,
         "angular.forceStrictTemplates": true,
         "yaml.schemas": {
-          "manifest-spec-19.11.25.json": ["manifest.yaml"]
+          "manifest-spec-19.15.19.json": ["manifest.yaml"]
         }
       },
       "extensions": [
